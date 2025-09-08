@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.texto-destacado{
+    color: #1A1C99;
+    text-decoration-line: underline;
+    text-decoration-color: #DB1432;
+}
+
+.titulo-blog{
+    color: #DB1432;
+    text-shadow: 1px 0.5px #595656;
+}
+
+.urgente{
+    color: #FF0000;
+}
+
+.caja{
+    padding: 5px;
+    border: 2px solid black;
+    margin: 10%;
+}
